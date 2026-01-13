@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 101 Final</title>
+    <link rel="stylesheet" href="project-101-final.css">
+</head>
+<body>
+    <section class="general_container">
+        <h2 class="centered_text">Front End Development Exam</h2>
+        <div class="form_container">
+            <form class="form_main_section" action="" method="">
+                <div><!--For the main section of the exam-->
+                    <div><!--This div is for the dropdown-->
+                        <label for="examsubject">Choose Exam Subject</label><!--Note: This is really intended to take students to another page for the exam they are selecting.-->
+                        <select id="examsubject" name="examsubject">
+                            <option value="html">HTML</option>
+                            <option value="css-styling">CSS-STYLING</option>
+                            <option value="css-layout">CSS-LAYOUT</option>
+                            <option value="javascript-elementary">JAVASCRIPT-ELEMENTARY</option>
+                            <option value="javascript-intermediate">JAVASCRIPT-INTERMEDIATE</option>
+                            <option value="javascript-advanced">JAVASCRIPT-ADVANCED</option>
+                        </select>
+                        <fieldset><!--This div is for the exam questions.-->
+                        <legend>What is boilerplate?</legend>
+                        <input type="radio" id="question1" name="question1" value="It's something used for cooking.">
+                        <label for="question1">It's something used for cooking.</label><br>
+                        <input type="radio" id="question1" name="question1" value="It's code that's required in every html type of web document.">
+                        <label for="question1">It's code that's required in every html type of web document.</label><br>
+                        <input type="radio" id="question1" name="question1" value="It's a type of code used for styling sheets.">
+                        <label for="question1">It's a type of code used for styling sheets.</label>
+                    </fieldset>
+                    <fieldset><!--This div is for the exam questions.-->
+                        <legend>What is a semantic html element?</legend>
+                        <input type="radio" id="question2" name="question2" value="It's a specific tag container that describes its purpose on a webpage.">
+                        <label for="question2">It's a specific tag container that describes its purpose on a webpage.</label><br>
+                        <input type="radio" id="question2" name="question2" value="It's an element that is rarely used.">
+                        <label for="question2">It's an element that is rarely used.</label><br>
+                        <input type="radio" id="question2" name="question2" value="It's used for semantic content.">
+                        <label for="question2">It's used for semantic content.</label>
+                    </fieldset>
+                    <fieldset><!--This div is for the exam questions.-->
+                        <legend>What are the two basic sections of an html document?</legend>
+                        <input type="checkbox" id="question3" name="question3" value="<head>.">
+                        <label for="question3">head</label><br>
+                        <input type="checkbox" id="question3" name="question3" value="It's an element that is rarely used.">
+                        <label for="question3">It's an element that is rarely used.</label><br>
+                        <input type="checkbox" id="question3" name="question3" value="body">
+                        <label for="question3">body</label>
+                    </fieldset>
+                    <fieldset><!--This div is for the exam questions.-->
+                        <legend>Describe what the DOM is.</legend>
+                        <label for="question4">Enter your description here:</label>
+                        <input type="textarea" id="question4" name="question4" required>
+                        
+                    </fieldset>
+                    </div>
+                    
+                    
+                    <div><!--This div is for the lone-bottom radio button.-->
+                        <fieldset><!--This div is for the exam questions.-->
+                        <legend>Do you feel you were prepared for this exam?</legend>
+                        <input type="radio" id="question5" name="question5" value="It's something used for cooking.">
+                        <label for="question5">It's something used for cooking.</label><br>
+                        
+                        <input type="radio" id="question5" name="question5" value="It's a type of code used for styling sheets.">
+                        <label for="question5">It's a type of code used for styling sheets.</label>
+                    </fieldset>
+                    </div>
+                    
+                    <div><!--This div is for the lone textarea.-->
+                        <fieldset><!--This div is for the exam questions.-->
+                        <legend>Please feel free to comment on your experience with this exam.</legend>
+                        <label for="question6">Enter your comments here:</label>
+                        <input type="textarea" id="question6" name="question6">
+                        
+                    </fieldset>
+                    </div>
+                    
+                </div>
+                    <div class="btn-container"><!--For the Submit Button-->
+                    <button class="submit-btn" type="submit">Send</button>
+                </div>
+            </form>
+        </div>
+    </section>
+    
+</body>
+</html>

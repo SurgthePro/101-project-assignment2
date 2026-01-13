@@ -1,0 +1,143 @@
+/*Global*/
+*
+{
+    margin: 0;
+    padding: 0;
+}
+/*Header*/
+.site-header
+{
+   background-color: black;
+   color: white;
+   padding: 20px;
+   text-align: center;  
+}
+.menu .menu-link-container
+{
+    list-style: none;
+}
+.menu-link-container
+{
+    display: flex;
+    width: 50%;
+    justify-content: space-between;
+}
+.menu-link a
+{
+    color: white;
+    text-decoration: none;
+}
+.menu
+{
+    display: flex;
+    flex-direction: row;
+    width: 30%;
+    justify-content: space-between;
+}
+.menu-bar-flex
+{
+    display: flex;
+    justify-content: space-around;
+}
+.submit-btn /*I'm confused about this code--I'm not sure what it was used for. */
+{
+    background-color: black;
+    color: yellow;
+    text-decoration: none;
+    padding: 10px;
+    text-align: center;
+    border-radius: 5px;
+}
+/*Main*/
+main
+{
+    width: 60%; 
+    text-align: center;
+    margin: 100px auto 100px auto;
+}
+main h2
+{
+    font-size: 52px;
+    text-align: center;
+    margin:10px auto;
+    width:50%;
+}
+main p
+{
+    font-size: 20px;
+    color: blue;
+    margin-top: 20px;
+}
+h2
+{
+    text-align: center;
+}
+.submit-btn /*This styling is for the Gallery Submit Button.*/
+{
+    background-color: yellow;
+    color: black;
+    text-decoration: none;
+    text-align: center;
+    padding: 10px;
+    border-radius: 5px;
+}
+/* Card Section */
+.flex-section
+{
+    display: flex;
+}
+.card
+{
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    width: 30%;
+}
+img
+{
+    max-width: 100%;
+}
+.flex-section h3
+{
+    text-align: center;
+}
+/*Form Section */
+.container
+{
+    width: 80%;
+    margin: 20px auto;
+}
+.form-container
+{
+    background-color: yellow;
+    padding: 20px;
+    border-radius: 10px;
+}
+.input-container
+{
+    display: flex;
+    margin-bottom: 20px;
+}
+.input-container input, .input-container textarea
+{
+    padding: 5px;
+    width: 80%;
+    border-radius: 5px;
+    border: none;
+}
+.input-container label
+{
+    width: 20%;
+}
+.btn-send
+{
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px;
+}
+.btn-container
+{
+    display: flex;
+    justify-content: flex-end;
+}
